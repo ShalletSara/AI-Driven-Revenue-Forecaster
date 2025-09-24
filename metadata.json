@@ -1,0 +1,5 @@
+{
+  "name": "AI Revenue Forecaster",
+  "description": "An AI-powered forecasting engine that predicts opportunity win probability, expected revenue, and closure timelines by analyzing historical sales data. It provides real-time, data-driven forecasts to help sales teams and managers make smarter, proactive decisions.",
+  "requestFramePermissions": []
+}
